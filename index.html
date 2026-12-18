@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>혐규오락실 · 游戏库离线版（28 款）</title>
+<style>
+  :root { --bg:#0e1116; --panel:#171c24; --line:#26303d; --ink:#e8edf5; --dim:#8d9aab; --accent:#f26b1d; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(1200px 600px at 50% -10%, #1b2430 0%, var(--bg) 60%);
+         color:var(--ink); font:15px/1.6 "Pretendard","Noto Sans KR","PingFang SC","Microsoft YaHei",system-ui,sans-serif; }
+  header { max-width:1120px; margin:0 auto; padding:56px 24px 8px; }
+  h1 { font-size:26px; margin:0 0 8px; letter-spacing:-.02em; }
+  h1 em { font-style:normal; color:var(--accent); }
+  .sub { color:var(--dim); font-size:13px; margin:0 0 20px; }
+  .sub code { background:#1d242e; padding:2px 6px; border-radius:5px; color:#b9c6d6; }
+  .bar { display:flex; gap:12px; flex-wrap:wrap; align-items:center; margin-bottom:8px; }
+  input[type=search] { flex:1 1 260px; background:var(--panel); border:1px solid var(--line); color:var(--ink);
+        padding:10px 14px; border-radius:10px; font-size:14px; outline:none; }
+  input[type=search]:focus { border-color:var(--accent); }
+  .count { color:var(--dim); font-size:13px; }
+  main { max-width:1120px; margin:0 auto; padding:16px 24px 64px; display:grid; gap:16px;
+          grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:14px; overflow:hidden;
+           text-decoration:none; color:inherit; display:flex; flex-direction:column;
+           transition:transform .16s ease, border-color .16s ease; }
+  .card:hover { transform:translateY(-3px); border-color:#3c4b5f; }
+  .art { aspect-ratio:16/10; background-size:cover; background-position:center; background-color:#0b0e13; }
+  .gradient { background:linear-gradient(135deg, hsl(var(--h1) 55% 32%), hsl(var(--h2) 60% 22%));
+               display:flex; align-items:center; justify-content:center; }
+  .gradient span { font-size:44px; font-weight:700; color:rgba(255,255,255,.82); }
+  .meta { padding:12px 14px 14px; }
+  .meta h2 { font-size:15px; margin:0 0 2px; }
+  .ko { margin:0; color:var(--dim); font-size:12.5px; }
+  .desc { margin:6px 0 0; color:#a8b4c4; font-size:12px; }
+  .stat { margin:8px 0 0; color:#6b7889; font-size:11.5px; }
+  footer { max-width:1120px; margin:0 auto; padding:0 24px 48px; color:#5f6b7a; font-size:12px; }
+  .hidden { display:none !important; }
+</style>
+</head>
+<body>
+<header>
+  <h1>혐규오락실 · <em>离线游戏库</em></h1>
+  <p class="sub">共 28 款作品，全部本地化打包 · 原作者 <code>aaffffffffff123-lang</code> ·
+     直接双击 <code>index.html</code> 即可从这里进入任何游戏</p>
+  <div class="bar">
+    <input id="q" type="search" placeholder="搜索中文名 / 韩文名 / 目录名…" autocomplete="off">
+    <span class="count" id="count">28 / 28</span>
+  </div>
+</header>
+<main id="grid">
+      <a class="card" href="games/block-puzzle/index.html" target="_blank" rel="noopener">
+        <div class="art" style="background-image:url('games/block-puzzle/og.png')"></div>
+        <div class="meta">
+          <h2>方块拼图</h2>
+          <p class="ko">블록 퍼즐</p>
+          
+          <p class="stat">2.4MB · 6 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/lean-on-me/index.html" target="_blank" rel="noopener">
+        <div class="art gradient" style="--h1:342;--h2:30"><span>기</span></div>
+        <div class="meta">
+          <h2>靠一靠</h2>
+          <p class="ko">기대기</p>
+          
+          <p class="stat">1.2MB · 5 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/pull-together/index.html" target="_blank" rel="noopener">
+        <div class="art" style="background-image:url('games/pull-together/assets/human-tower-preview.jpg')"></div>
+        <div class="meta">
+          <h2>惊险人塔</h2>
+          <p class="ko">아슬아슬 인간 탑 쌓기</p>
+          
+          <p class="stat">1.1MB · 5 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/plucking-negative-energy/index.html" target="_blank" rel="noopener">
+        <div class="art" style="background-image:url('games/plucking-negative-energy/cover-asmr-portrait.webp')"></div>
+        <div class="meta">
+          <h2>拔除负能量</h2>
+          <p class="ko">부정적인 생각 뽑기</p>
+          <p class="desc">把负面念头一根根拔掉的 ASMR 游戏</p>
+          <p class="stat">2.8MB · 10 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/not-on-my-bridge/index.html" target="_blank" rel="noopener">
+        <div class="art gradient" style="--h1:132;--h2:180"><span>생</span></div>
+        <div class="meta">
+          <h2>生命之桥</h2>
+          <p class="ko">생명의 다리</p>
+          
+          <p class="stat">1.1MB · 14 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/kcwf/index.html" target="_blank" rel="noopener">
+        <div class="art" style="background-image:url('games/kcwf/og.png')"></div>
+        <div class="meta">
+          <h2>韩国创作人福利财团</h2>
+          <p class="ko">한국창작인복지재단</p>
+          <p class="desc">每个人都是艺术家——全民创作支援项目</p>
+          <p class="stat">2.0MB · 4 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/deep-down/index.html" target="_blank" rel="noopener">
+        <div class="art" style="background-image:url('games/deep-down/og-preview-v1.jpg')"></div>
+        <div class="meta">
+          <h2>沉潜</h2>
+          <p class="ko">침잠하기</p>
+          
+          <p class="stat">518.9KB · 6 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/ironfist/index.html" target="_blank" rel="noopener">
+        <div class="art" style="background-image:url('games/ironfist/og.png')"></div>
+        <div class="meta">
+          <h2>铁拳</h2>
+          <p class="ko">鉄拳</p>
+          <p class="desc">千日之练谓之锻，万日之练谓之炼</p>
+          <p class="stat">4.7MB · 28 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/egotrip/index.html" target="_blank" rel="noopener">
+        <div class="art" style="background-image:url('games/egotrip/og.png')"></div>
+        <div class="meta">
+          <h2>填满认同欲</h2>
+          <p class="ko">인정욕구 채우기</p>
+          
+          <p class="stat">2.9MB · 5 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/sajudosa/index.html" target="_blank" rel="noopener">
+        <div class="art" style="background-image:url('games/sajudosa/og.png')"></div>
+        <div class="meta">
+          <h2>四柱道士</h2>
+          <p class="ko">사주도사</p>
+          <p class="desc">用四柱与星座解读命格、财运、事业与关系走向</p>
+          <p class="stat">7.6MB · 123 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/self-pity-defense/index.html" target="_blank" rel="noopener">
+        <div class="art" style="background-image:url('games/self-pity-defense/og-preview.png')"></div>
+        <div class="meta">
+          <h2>自怜防御</h2>
+          <p class="ko">자기연민 디펜스</p>
+          
+          <p class="stat">1.3MB · 6 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/spider/index.html" target="_blank" rel="noopener">
+        <div class="art" style="background-image:url('games/spider/assets/og-image-v1.png')"></div>
+        <div class="meta">
+          <h2>蜘蛛人生</h2>
+          <p class="ko">거미살이</p>
+          
+          <p class="stat">2.7MB · 4 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/friendhazard/index.html" target="_blank" rel="noopener">
+        <div class="art gradient" style="--h1:47;--h2:95"><span>친</span></div>
+        <div class="meta">
+          <h2>朋友哈扎德</h2>
+          <p class="ko">친구하자드</p>
+          <p class="desc">近未来“精神健康 1 级”的我被众人求着做朋友</p>
+          <p class="stat">3.2MB · 11 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/room-of-thought/index.html" target="_blank" rel="noopener">
+        <div class="art gradient" style="--h1:284;--h2:332"><span>사</span></div>
+        <div class="meta">
+          <h2>思惟之房</h2>
+          <p class="ko">사유의 방</p>
+          <p class="desc">用巨型圆珠笔搅动井盖引蚊、把蚊子贴进日记的参与式 3D 作品</p>
+          <p class="stat">944.4KB · 1 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/self-esteem-meter/index.html" target="_blank" rel="noopener">
+        <div class="art" style="background-image:url('games/self-esteem-meter/og.png')"></div>
+        <div class="meta">
+          <h2>自尊实验室</h2>
+          <p class="ko">에스팀랩</p>
+          <p class="desc">32 道题测出自尊指数</p>
+          <p class="stat">3.4MB · 55 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/meaning-of-life/index.html" target="_blank" rel="noopener">
+        <div class="art gradient" style="--h1:67;--h2:115"><span>삶</span></div>
+        <div class="meta">
+          <h2>人生的意义</h2>
+          <p class="ko">삶의 의미</p>
+          
+          <p class="stat">234.7KB · 2 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/crying-bowl/index.html" target="_blank" rel="noopener">
+        <div class="art" style="background-image:url('games/crying-bowl/og-crying-bowl-v1.jpg')"></div>
+        <div class="meta">
+          <h2>哭泣碗</h2>
+          <p class="ko">CRYING BOWL</p>
+          <p class="desc">锻造的碗与刮擦蛙乐器</p>
+          <p class="stat">496.6KB · 4 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/self-cultivation/index.html" target="_blank" rel="noopener">
+        <div class="art" style="background-image:url('games/self-cultivation/preview.png')"></div>
+        <div class="meta">
+          <h2>养我</h2>
+          <p class="ko">나 기르기</p>
+          
+          <p class="stat">2.2MB · 5 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/kings-orbit/index.html" target="_blank" rel="noopener">
+        <div class="art" style="background-image:url('games/kings-orbit/first-contacts-preview.jpg')"></div>
+        <div class="meta">
+          <h2>初次接触</h2>
+          <p class="ko">FIRST CONTACTS</p>
+          
+          <p class="stat">1.3MB · 15 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/roach/index.html" target="_blank" rel="noopener">
+        <div class="art" style="background-image:url('games/roach/og.png')"></div>
+        <div class="meta">
+          <h2>蟑螂</h2>
+          <p class="ko">바퀴벌레</p>
+          
+          <p class="stat">5.1MB · 39 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/jockey-rider/index.html" target="_blank" rel="noopener">
+        <div class="art gradient" style="--h1:151;--h2:199"><span>자</span></div>
+        <div class="meta">
+          <h2>骑师</h2>
+          <p class="ko">자키 라이더</p>
+          
+          <p class="stat">2.3MB · 5 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/pigeon/index.html" target="_blank" rel="noopener">
+        <div class="art" style="background-image:url('games/pigeon/pigeon-preview.jpg')"></div>
+        <div class="meta">
+          <h2>鸽子游戏</h2>
+          <p class="ko">비둘기 게임</p>
+          
+          <p class="stat">915.9KB · 6 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/selflove/index.html" target="_blank" rel="noopener">
+        <div class="art gradient" style="--h1:10;--h2:58"><span>스</span></div>
+        <div class="meta">
+          <h2>爱自己</h2>
+          <p class="ko">스스로를 사랑하기</p>
+          
+          <p class="stat">144.1KB · 4 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/split/index.html" target="_blank" rel="noopener">
+        <div class="art gradient" style="--h1:342;--h2:30"><span>나</span></div>
+        <div class="meta">
+          <h2>逃离我自己</h2>
+          <p class="ko">나에게서 도망치기</p>
+          
+          <p class="stat">69.4KB · 1 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/whale/index.html" target="_blank" rel="noopener">
+        <div class="art gradient" style="--h1:311;--h2:359"><span>고</span></div>
+        <div class="meta">
+          <h2>夸夸鲸鱼</h2>
+          <p class="ko">고래 칭찬하기</p>
+          <p class="desc">给鲸鱼一句温暖的话</p>
+          <p class="stat">248.5KB · 1 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/jine/index.html" target="_blank" rel="noopener">
+        <div class="art" style="background-image:url('games/jine/preview.jpg')"></div>
+        <div class="meta">
+          <h2>蜈蚣不会走路</h2>
+          <p class="ko">지네 못 걷기</p>
+          
+          <p class="stat">4.2MB · 2 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/forklift/index.html" target="_blank" rel="noopener">
+        <div class="art gradient" style="--h1:3;--h2:51"><span>지</span></div>
+        <div class="meta">
+          <h2>叉车训练院</h2>
+          <p class="ko">지게차 연수원</p>
+          
+          <p class="stat">583.6KB · 31 个文件</p>
+        </div>
+      </a>
+      <a class="card" href="games/floor3/index.html" target="_blank" rel="noopener">
+        <div class="art" style="background-image:url('games/floor3/main-preview.jpg')"></div>
+        <div class="meta">
+          <h2>深夜物流中心 3 层</h2>
+          <p class="ko">심야물류센터 3층</p>
+          <p class="desc">叉车灯光先到的深夜拣货班</p>
+          <p class="stat">1.8MB · 14 个文件</p>
+        </div>
+      </a>
+</main>
+<footer>原件来自 GitHub Pages 静态站点，已移除 .git 与统计脚本，路径全部改为相对路径，可离线运行或重新托管到任意静态服务器。</footer>
+<script>
+  const q = document.getElementById('q'), cards = [...document.querySelectorAll('.card')],
+        cnt = document.getElementById('count'), total = cards.length;
+  q.addEventListener('input', () => {
+    const k = q.value.trim().toLowerCase();
+    let n = 0;
+    cards.forEach(c => {
+      const hit = !k || c.textContent.toLowerCase().includes(k) || c.getAttribute('href').toLowerCase().includes(k);
+      c.classList.toggle('hidden', !hit);
+      if (hit) n++;
+    });
+    cnt.textContent = n + ' / ' + total;
+  });
+</script>
+</body>
+</html>
