@@ -31,10 +31,21 @@
     └── …
 ```
 
-## 使用
+## 怎么打开
 
-- 在线：https://frank-bonus18.github.io/korean-game-library/
-- 离线：解压后双击根目录 `index.html`，点卡片进游戏；也可直接打开 `games/<目录名>/index.html`。
+**省事版**：什么都不用开，直接访问 https://frank-bonus18.github.io/korean-game-library/ ，效果和离线包完全一样。
+
+**离线包三种打开方式：**
+
+| 方式 | 操作 | 适合 |
+|---|---|---|
+| 一键脚本（推荐） | Windows 双击 `启动-Windows.bat`；macOS 双击 `启动-macOS.command`；Linux 运行 `./启动-Linux.sh` | 全部 28 款都能跑 |
+| 命令行 | 在解压目录执行 `python3 -m http.server 8000`，浏览器打开 `http://localhost:8000` | 有 Python 的机器 |
+| 直接双击 `index.html` | 大厅能看，但 **9 款会白屏**（见下方说明） | 只想快速看一眼 |
+
+⚠️ 必须走 http 的原因：`deep-down`、`egotrip`、`friendhazard`、`ironfist`、`jine`、`roach`、`room-of-thought`、`self-pity-defense`、`split` 这 9 款用了 ES Module 或 `fetch` 加载资源，浏览器在 `file://` 协议下会直接拦掉（CORS），页面一片空白。用脚本起本地服务就正常。
+
+手机端：iOS/Android 的浏览器没法直接打开本地 html 文件夹，离线包请用上面的线上地址代替，或装一个能起 HTTP 服务的 App。
 
 ## 作品清单（28 款）
 
